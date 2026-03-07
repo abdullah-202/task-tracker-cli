@@ -1,0 +1,22 @@
+{
+  "name": "task-tracker-cli",
+  "version": "1.0.0",
+  "description": "A CLI based app that is use to add delete update and mark task as done or in progress all from Command Line",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abdullah-202/task-tracker-cli.git"
+  },
+  "keywords": [
+    "task-tracker"
+  ],
+  "author": "Abdullah Asif",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/abdullah-202/task-tracker-cli/issues"
+  },
+  "homepage": "https://github.com/abdullah-202/task-tracker-cli#readme"
+}
