@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "A CLI based app that is use to add delete update and mark task as done or in progress all from Command Line",
   "main": "index.js",
+  "bin": {
+    "task-cli": "./index.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
